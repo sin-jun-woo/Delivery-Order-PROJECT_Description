@@ -1,0 +1,42 @@
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid black;
+  padding: 0.5rem 0.2rem;
+  margin: 0.5rem 1rem 0.5rem 0;
+}
+
+.name {
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.price {
+  font-weight: bold;
+}
+
+.quantity {
+  border: 1.5px solid black;
+  margin-left: 5px;
+  padding: 0.15rem 0.6rem;
+  border-radius: 6px;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.buttons button {
+  background: none;
+  padding: 0.2rem 0.7rem;
+  box-shadow: 0.15rem 0.15rem 0.1rem rgba(0, 0, 0, 0.7);
+  margin-right: 0.6rem;
+}

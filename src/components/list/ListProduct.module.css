@@ -1,0 +1,33 @@
+.item {
+  margin: 3rem 5rem 1rem 5rem;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin: 0;
+  padding: 0;
+}
+
+.counterNumber {
+  padding: 0.2rem 3rem 0.2rem 0.2rem;
+  margin-left: 0.5rem;
+}
+
+.counterNumber input {
+  margin-left: 1rem;
+}
+
+.action {
+  box-shadow: 0.15rem 0.15rem 0.1rem rgba(0, 0, 0, 0.8);
+  background: none;
+  position: relative;
+  margin-top: 1.5rem;
+  margin-left: 3rem;
+}
